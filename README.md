@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Mehtab Khan 👋
 
-<!--
-**Mehtab161/Mehtab161** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.E. Computer Science & Engineering (AI & ML) Graduate – 2026
 
-Here are some ideas to get you started:
+## About Me
+- Aspiring Manual Tester / QA Engineer.
+- Learning Software Testing at QSpiders.
+- Interested in Software Quality Assurance and API Testing.
+- Practising test case design, bug reporting and functional testing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+- Manual Testing
+- Functional Testing
+- Regression Testing
+- Smoke Testing
+- Sanity Testing
+- Exploratory Testing
+- API Testing – Postman
+- SQL / Oracle SQL
+- Python
+
+## Testing Knowledge
+- SDLC & STLC
+- Test Case Design
+- Test Scenarios
+- Bug Life Cycle
+- Defect Reporting
+- Boundary Value Analysis
+- Equivalence Partitioning
+
+## Education
+B.E. Computer Science & Engineering (AI & ML), 2026
+
+## Training
+Software Testing – QSpiders
